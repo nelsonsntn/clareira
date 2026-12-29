@@ -454,6 +454,7 @@ dialog.resp{--c:var(--s-ar)}
 .f-mao.mini .fc-passo{display:none}
 .f-carta.feita{filter:saturate(.4)}
 .f-carta.feita>*{opacity:.75}
+.f-carta.feita,.f-mao.mini .f-carta.feita{padding-bottom:24px}
 .f-carta.feita::after{content:"✓";position:absolute;right:10px;bottom:4px;font-size:20px;color:var(--c);font-weight:700}
 .f-carta.fechada{cursor:default;box-shadow:none;background:transparent;border-style:dashed}
 .f-carta.fechada>*{opacity:.5}
@@ -614,6 +615,16 @@ dialog.f-noti::backdrop{background:rgba(20,16,12,.55)}
       <div class="d-grade" id="tr-temp"></div>
     </div>
     <div class="d-grupo">
+      <h2>Semanas de tradição</h2>
+      <p class="small">Sete dias de prática com uma tradição do movimento. Ocupam o lugar da temporada.</p>
+      <div class="d-grade" id="tr-semanas"></div>
+    </div>
+    <div class="d-grupo">
+      <h2>A dois</h2>
+      <p class="small">Uma escada para dois adultos, com um terceiro olhando. Antes, leia os cuidados de cada carta.</p>
+      <div class="d-grade" id="tr-dois"></div>
+    </div>
+    <div class="d-grupo">
       <h2>Desafios de 30 dias</h2>
       <p class="small">Desafios extras, que correm junto com o baralho. Cada dia em que você atinge a meta conta um dia; os dias perdidos não zeram o desafio, só adiam o fim. Para começar, escolha um ou dois: é melhor concluir um desafio do que abandonar cinco.</p>
       <div class="d-lista" id="d-lista"></div>
@@ -757,8 +768,9 @@ dialog.f-noti::backdrop{background:rgba(20,16,12,.55)}
       <li><b>Espaço livre e chão macio</b> nas cartas de luta, de carregar e de voo.</li>
     </ul>
     <h3>Trilhas</h3>
-    <p>A aba Trilhas dá direção à tiragem sem tirar dela a surpresa. Uma <b>escada</b> é uma progressão de habilidade (Empurrar, Puxar, Pernas, Centro, Coluna para trás, Chão, Equilíbrio, Quatro apoios), e cada degrau é uma carta do baralho. Enquanto a escada estiver ativa, a carta do seu degrau entra todo dia na aula, no encaixe do naipe dela, e o Despertar traz o preparo que ela pede. Dá para começar de qualquer degrau. Quando a carta sair limpa, na dose toda e com boa forma, toque em “Saiu limpa hoje”, na ficha da carta ou na própria escada. Com dois dias assim, o próximo degrau fica pronto, mas só sobe quando você decide, e dá para descer quando quiser. Uma <b>temporada</b> dura catorze dias de prática: fixa o foco e o tema, garante uma ou duas cartas por dia e deixa o resto para o sorteio. Coluna de quem passa o dia sentado, Voltar ao chão (que começa e termina com o teste de sentar e levantar) e Noite e sono (curta e suave, com a escada em pausa). Uma escada e uma temporada de cada vez; as duas aparecem nos eixos do dia, e as cartas que elas puseram na aula vêm marcadas acima de cada encaixe.</p>
+    <p>A aba Trilhas dá direção à tiragem sem tirar dela a surpresa. Uma <b>escada</b> é uma progressão de habilidade (Empurrar, Puxar, Pernas, Centro, Coluna para trás, Chão, Equilíbrio, Quatro apoios, Parada de mão, Pendurar e trepar, Saltar e aterrissar e, a dois, Acroyoga), e cada degrau é uma carta do baralho. Enquanto a escada estiver ativa, a carta do seu degrau entra todo dia na aula, no encaixe do naipe dela, e o Despertar traz o preparo que ela pede. Dá para começar de qualquer degrau. Quando a carta sair limpa, na dose toda e com boa forma, toque em “Saiu limpa hoje”, na ficha da carta ou na própria escada. Com dois dias assim, o próximo degrau fica pronto, mas só sobe quando você decide, e dá para descer quando quiser. Uma <b>temporada</b> dura catorze dias de prática: fixa o foco e o tema, garante uma ou duas cartas por dia e deixa o resto para o sorteio. Coluna de quem passa o dia sentado, Voltar ao chão (que começa e termina com o teste de sentar e levantar) e Noite e sono (curta e suave, com a escada em pausa). Uma escada e uma temporada de cada vez; as duas aparecem nos eixos do dia, e as cartas que elas puseram na aula vêm marcadas acima de cada encaixe.</p>
     <p>A <b>Primeira clareira</b> é a porta de entrada: catorze dias de prática, contando só os dias em que você marca uma carta. Na primeira semana a aula é curta e as seis cartas já vêm escolhidas; na segunda, ela é média, com duas ou três cartas marcadas e o resto sorteado. O nível fica suave e as cartas marcadas não pedem equipamento. Enquanto dura, ela ocupa o lugar da temporada e a escada fica em pausa. A dois, a carta do Encontro toma o encaixe dela. Ao fim, dá para recomeçar quando quiser, na aba Trilhas.</p>
+    <p>As <b>semanas de tradição</b> são sete dias de prática, em aula média, com cartas marcadas do Método Natural de Hébert, da bioginástica, da ioga ou da calistenia; ocupam o lugar da temporada. Cartas acima do seu nível ou sem o equipamento ficam de fora.</p>
     <h3>Desafios e conquistas</h3>
     <p>Mais abaixo, na mesma aba, ficam os desafios extras de 30 dias, que correm junto com o baralho, em três grupos. No corpo: Cócoras 30/30 (inspirado em Ido Portal), Pendurar todo dia, Uma perna só, Prancha somada e Flexões espalhadas. Na mente e na respiração: Respiração lenta, Meditação diária e Acordar sem tela. No dia a dia: Chão sem mãos, Lanches de movimento, Descalço, Caminhada ao ar livre e Viver no chão. Os de tempo têm um cronômetro que soma o tempo do dia; os de repetições, um contador. Uma vez por mês, o teste de sentar e levantar dá uma nota de 0 a 10, para acompanhar a evolução. As conquistas reconhecem o caminho: completar todas as cartas de um naipe, atingir as metas da jornada, recomeçar depois de uma pausa, concluir um desafio.</p>
     <h3>Treino de respiração</h3>
@@ -1171,6 +1183,11 @@ fSomIniciar("clareira");
 /* NOTÍCIAS deste app: a mais recente primeiro. A cada atualização, acrescente uma no topo
    (id = data AAAA-MM-DD; -b, -c... se houver mais de uma no mesmo dia). */
 const NOTICIAS = [
+  {id:"2026-12-29-restante", titulo:"Novas escadas, semanas e a dois", itens:[
+    "Três escadas novas: Parada de mão, Pendurar e trepar, Saltar e aterrissar.",
+    "Semanas de tradição, nas Trilhas: Método Natural, Bioginástica, Ioga e Calistenia, sete dias cada.",
+    "No Encontro, cartas de puxar, carregar, lançar, lutar brincando e ajudar."
+  ]},
   {id:"2026-12-29-porta", titulo:"Primeira clareira", itens:[
     "Uma porta de entrada de catorze dias para conhecer o baralho do começo: seis cartas já escolhidas na primeira semana, e o sorteio entrando aos poucos na segunda.",
     "Ela aparece no alto da Tiragem do dia. Quem já pratica toca em “Já pratico” e segue como antes; a porta continua na aba Trilhas."
@@ -1544,7 +1561,11 @@ const PREPARO = {
        "Barra fixa":"ombros","Barra assistida com elástico":"ombros","Mergulho nas paralelas":"ombros","Mergulho no banco":"ombros",
        "Apoio nas argolas":"ombros","Braquiação":"ombros",
        "Contrapeso às cócoras":"pernas","Túnel":"punhos","Levantar costas com costas":"pernas","Prancha bate-mão":"punhos ombros",
-       "Cavalinho":"pernas","Aviãozinho":"pernas"},
+       "Cavalinho":"pernas","Aviãozinho":"pernas",
+       "Pés na parede em L":"punhos ombros","Coice de burro":"punhos","Saída de lado":"punhos ombros","Parada de mão livre":"punhos ombros",
+       "Balanço pendurado":"ombros","Descida lenta na barra":"ombros","Subir num muro baixo":"ombros",
+       "Saltar para o degrau":"pernas","Descer do degrau":"pernas","Salto de precisão":"pernas",
+       "Carregar no ombro":"pernas","Arrastar com cuidado":"pernas","Dar pé":"pernas","Pés nos quadris":"pernas","Pássaro":"pernas","Trono":"pernas","Estrela":"ombros"},
   prep:{"Punhos prontos":"punhos","Escápulas ativas":"ombros punhos","Saudação ao sol":"punhos coluna ombros","Onda da coluna":"coluna",
         "Cócoras profunda":"pernas","Rodar as articulações":"pernas ombros","Polichinelo":"pernas","Pular corda":"pernas","Ombros em rodas":"ombros"}
 };
@@ -1579,6 +1600,19 @@ function estimar(c){
  Marcas: f (vista de frente), ar (no ar), esp (espelhada), nochao (sem chão), barra@h, paralelas@h, argolas@h, mesa@h1,
  banco@h1, banco@p2, degrau@p1, escada@p1, parede@esq, parede@dir, porta@dir, elastico@h, elastico@joelho, corda, peso@h. */
 const FIG = {
+// escadas novas
+"Pés na parede em L":"-70 -20 -90 -90 -92 -92 0 0 0 0 ; parede@dir nochao",
+"Coice de burro":"-45 0 -85 -90 -92 -92 60 -100 50 -110 ; ar",
+"Saída de lado":"-90 0 -60 -70 -120 -110 130 130 50 50 ; f",
+"Parada de mão livre":"-90 0 -90 -90 -92 -92 90 90 88 88",
+"Escápulas penduradas":"90 0 90 90 88 88 -92 -92 -90 -90 ; barra@h nochao",
+"Balanço pendurado":"100 0 95 95 85 85 -70 -75 -65 -70 ; barra@h nochao",
+"Descida lenta na barra":"88 0 -20 100 -25 105 -80 -110 -75 -115 ; barra@h nochao",
+"Subir num muro baixo":"60 10 -70 -80 -75 -85 0 -90 -80 -100 ; degrau@p1",
+"Aterrissagem macia":"70 10 -20 0 -25 -5 -20 -110 -25 -105",
+"Saltar para o degrau":"75 10 30 40 35 45 0 -80 -10 -90 ; ar degrau@p1",
+"Descer do degrau":"80 0 20 30 30 40 -30 -100 -70 -90 ; ar",
+"Salto de precisão":"60 20 -150 -160 -155 -165 -30 -100 -35 -105 ; ar",
 // Ar
 "Respiração abdominal":"180 0 20 -20 45 -50 50 -50 48 -52",
 "Respiração completa":"90 0 -60 150 -70 -10 -5 175 5 -178",
@@ -1797,6 +1831,33 @@ const iso = d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+St
 const hojeISO = iso(new Date());
 const diasEntre = (a,b)=>Math.round((Date.parse(b+"T12:00:00")-Date.parse(a+"T12:00:00"))/864e5);
 const dataCurta = d=>new Date(d+"T12:00:00").toLocaleDateString("pt-BR",{day:"numeric",month:"short"});
+C.push(
+/* ---------- parada de mão, pendurar e trepar, saltar e aterrissar ---------- */
+{"n": "forca", "t": "Pés na parede em L", "o": "CA", "l": 2, "mv": "empurrar", "te": "forca equil", "fo": "ombros centro", "eq": "parede", "d": "3 × 20 s", "p": ["De quatro, com os pés encostados na parede e as mãos a um comprimento de perna dela.", "Suba um pé e depois o outro, até a altura do quadril.", "Empurre o chão e leve o quadril para cima das mãos, pernas paralelas ao chão.", "Desça um pé de cada vez."], "r": "Regular; solte o ar ao empurrar.", "c": "Evite com hipertensão, glaucoma ou problema cervical. Se os braços tremerem, desça.", "v": "Comece com os pés mais baixos, num degrau."},
+{"n": "forca", "t": "Coice de burro", "o": "CA", "l": 2, "mv": "empurrar", "te": "forca energia", "fo": "ombros centro", "d": "3 × 6", "p": ["Agache e apoie as mãos no chão, na largura dos ombros.", "Olhe um ponto entre as mãos, um pouco à frente.", "Dê um pequeno salto, levando o quadril para cima e os calcanhares na direção do glúteo.", "Volte aos pés sem barulho, antes de saltar de novo."], "r": "Expire no salto.", "c": "Chão livre à frente. Comece com saltos bem baixos.", "v": "Salte mais alto aos poucos, até o quadril passar por cima dos ombros."},
+{"n": "forca", "t": "Saída de lado", "o": "", "l": 2, "te": "equil fluidez", "fo": "ombros inteiro", "d": "5 de cada lado", "p": ["Apoie as mãos no chão, uma depois da outra, um pouco à frente dos pés.", "Dê um impulso leve com as pernas, levando o quadril para o alto.", "Gire o corpo para o lado e desça com um pé e depois o outro, como numa estrela baixa.", "É por aqui que se sai quando a parada de mão passa do ponto."], "r": "Contínua.", "c": "Espaço livre em volta e chão que não escorregue.", "v": "Aumente a altura do quadril só quando a descida for silenciosa."},
+{"n": "equilibrio", "t": "Parada de mão livre", "o": "CA", "l": 3, "te": "equil forca", "fo": "ombros centro", "d": "8 tentativas", "p": ["Antes, firme a Saída de lado: é ela que protege a queda.", "Mãos na largura dos ombros, dedos abertos agarrando o chão.", "Suba um pé e depois o outro, sem parede.", "Corrija o equilíbrio com a ponta dos dedos. Segure o que der e desça com controle."], "r": "Curta e regular; não prenda.", "c": "Evite com hipertensão, glaucoma ou problema cervical. Chão livre em volta.", "v": "Perto da parede, tire um pé dela e depois o outro."},
+{"n": "forca", "t": "Escápulas penduradas", "o": "CA", "l": 1, "mv": "puxar", "te": "forca", "fo": "ombros", "eq": "barra|argolas", "d": "3 × 6", "p": ["Pendurado na barra, braços estendidos e ombros soltos.", "Sem dobrar os cotovelos, puxe os ombros para longe das orelhas: o corpo sobe um pouco.", "Segure um instante.", "Solte devagar até voltar a pender."], "r": "Expire ao puxar.", "c": "Desça com os pés, sem saltar.", "v": "Deixe os pés apoiados num banco para aliviar o peso."},
+{"n": "forca", "t": "Balanço pendurado", "o": "MN", "l": 2, "te": "fluidez forca", "fo": "ombros centro", "eq": "barra|argolas", "d": "3 × 10 balanços", "p": ["Pendure-se com os ombros ativos.", "Comece um balanço pequeno, levando o peito à frente e depois o quadril.", "Deixe o ritmo crescer sem puxar com os braços.", "Para parar, encolha o movimento antes de descer."], "r": "Solta, no ritmo do balanço.", "c": "Só solte a barra com o corpo parado.", "v": "Solte uma mão no fim do balanço e volte a pegar, perto do chão."},
+{"n": "forca", "t": "Descida lenta na barra", "o": "CA", "l": 2, "mv": "puxar", "te": "forca", "fo": "ombros", "eq": "barra", "d": "3 × 3", "p": ["Suba num banco até o queixo ficar acima da barra.", "Tire os pés e segure um instante.", "Desça o mais devagar que puder, contando até cinco.", "No fim, apoie os pés e suba pelo banco de novo."], "r": "Expire durante a descida.", "c": "Pare antes de o braço perder o controle; não despenque.", "v": "Pare no meio do caminho por dois segundos."},
+{"n": "caminho", "t": "Subir num muro baixo", "o": "MN", "l": 2, "te": "forca fluidez", "fo": "inteiro", "eq": "espaco", "d": "5 vezes", "p": ["Escolha um muro ou mureta firme, na altura da cintura.", "Mãos em cima, um pequeno salto e apoie o quadril ou o peito.", "Passe um joelho e depois o pé, e fique de pé ou sentado.", "Desça sentando na borda e escorregando até os pés tocarem o chão."], "r": "Expire ao subir.", "c": "Teste a firmeza antes. Nada de muro alto ou com vidro; confira o outro lado.", "v": "Suba sem usar o joelho, levando o pé direto ao topo."},
+{"n": "caminho", "t": "Aterrissagem macia", "o": "MN", "l": 1, "te": "equil forca", "fo": "pernas", "d": "3 × 8", "p": ["Em pé, suba nas pontas dos pés com os braços para o alto.", "Caia nas próprias pernas: pontas, depois calcanhares, joelhos e quadril dobrando juntos.", "Os joelhos apontam para onde apontam os pés.", "Não faça barulho. Fique parado um instante e suba de novo."], "r": "Expire ao aterrissar.", "c": "Com dor no joelho, só dobre as pernas, sem saltar.", "v": "Faça um salto bem pequeno antes de aterrissar."},
+{"n": "caminho", "t": "Saltar para o degrau", "o": "CA", "l": 2, "te": "forca energia", "fo": "pernas", "eq": "degrau", "d": "3 × 5", "p": ["De frente para um degrau firme e baixo.", "Dobre os joelhos e leve os braços atrás.", "Salte com os dois pés para cima do degrau, o pé inteiro no apoio.", "Pouse macio, fique de pé e desça andando."], "r": "Expire no salto.", "c": "Degrau que não se mexa nem escorregue. Desça andando, não saltando.", "v": "Suba o degrau só quando o pouso for silencioso."},
+{"n": "caminho", "t": "Descer do degrau", "o": "MN", "l": 2, "te": "forca equil", "fo": "pernas", "eq": "degrau", "d": "3 × 5", "p": ["De pé num degrau baixo, na borda.", "Dê um passo no ar (sem pular para cima) e caia nos dois pés.", "Amorteça com pontas, joelhos e quadril, sem barulho.", "Pare firme antes de subir de novo."], "r": "Expire no pouso.", "c": "Altura de um degrau comum. Pare se o joelho doer.", "v": "Depois do pouso, emende um salto curto à frente."},
+{"n": "caminho", "t": "Salto de precisão", "o": "MN", "l": 3, "te": "equil forca", "fo": "pernas", "eq": "espaco", "d": "8 saltos", "p": ["Marque no chão uma linha estreita ou um quadrado pouco maior que os pés.", "Salte com os dois pés e pouse dentro da marca.", "Segure o pouso por dois segundos, sem mexer os pés.", "Aumente a distância só depois de três acertos seguidos."], "r": "Inspire ao carregar, expire no salto.", "c": "Chão plano e seco. A marca fica no chão, nunca no alto.", "v": "Salte de um pé e pouse nos dois."},
+/* ---------- a dois: contrapeso, carregar, lançar, luta, alongar, ajudar e acroyoga ---------- */
+{"n": "encontro", "t": "Puxar inclinado", "o": "", "l": 1, "com": "ambos", "cr": "O adulto se inclina menos, do tamanho do peso da criança.", "te": "forca equil", "fo": "ombros pernas", "d": "6 vezes", "p": ["De frente, pés juntos, quase ponta com ponta.", "Segurem-se pelos punhos e inclinem-se para trás até os braços ficarem estendidos, corpo reto.", "Puxem devagar até voltarem a ficar de pé, os dois ao mesmo tempo.", "Ninguém solta sem avisar."], "r": "Expirem ao puxar.", "c": "Chão que não escorregue e nada atrás de vocês.", "v": "Com um braço só de cada vez, trocando no alto."},
+{"n": "encontro", "t": "Carregar juntos", "o": "MN", "l": 1, "com": "ambos", "cr": "A criança segura a ponta leve.", "te": "forca", "fo": "inteiro", "d": "4 travessias", "p": ["Escolham um objeto pesado para um só: uma mala cheia, um galão, uma caixa.", "Agachem um de cada lado, costas longas.", "Contem até três e subam com as pernas, juntos.", "Caminhem no mesmo passo e avisem antes de baixar."], "r": "Contínua; expirem ao levantar.", "c": "Peso que os dois sustentem com folga. Baixar também é com as pernas.", "v": "Um anda de costas; o outro guia."},
+{"n": "encontro", "t": "Arrastar com cuidado", "o": "MN", "l": 2, "com": "adulto", "te": "forca", "fo": "pernas centro", "d": "3 travessias para cada um", "p": ["Um deita de costas sobre um lençol ou toalha firme.", "O outro se agacha atrás da cabeça e segura as pontas do pano junto aos ombros.", "Sobe um pouco com as pernas e caminha de costas, devagar, olhando por onde vai.", "No fim, pousa a cabeça e os ombros com calma. Troquem."], "r": "Quem puxa não prende o ar.", "c": "Piso liso e livre. Quem é arrastado mantém o queixo recolhido.", "v": "Sem pano: braços por baixo das axilas, segurando os antebraços cruzados do outro."},
+{"n": "encontro", "t": "Carregar no ombro", "o": "MN", "l": 3, "com": "adulto", "te": "forca equil", "fo": "pernas centro", "d": "3 subidas para cada lado", "p": ["De frente: quem carrega segura o punho direito do outro com a mão esquerda.", "Agacha, passa a cabeça sob esse braço e apoia o ombro no quadril do outro; o braço direito passa entre as pernas dele.", "Sobe com as pernas, costas longas, o outro deitado sobre os dois ombros.", "No começo, só subir e descer. Depois, alguns passos. Para descer, dobre os joelhos até os pés do outro tocarem o chão."], "r": "Expire ao levantar.", "c": "Só com peso parecido ou menor que o seu. Com dor nas costas, no ombro ou no joelho, pule. Treinem com um terceiro por perto.", "v": "Com a firmeza conquistada, atravesse a sala."},
+{"n": "encontro", "t": "Passe que cresce", "o": "MN", "l": 1, "com": "ambos", "cr": "Comecem sentados, rolando a bola.", "te": "energia equil", "fo": "ombros", "eq": "bola", "d": "5 min", "p": ["Frente a frente, a dois passos, com uma bola ou um objeto macio.", "Passem com as duas mãos, na altura do peito, e amorteçam ao pegar.", "A cada cinco passes sem cair, um dá um passo atrás.", "Quando cair, voltem um passo."], "r": "Expire ao lançar.", "c": "Longe de vidros e quinas.", "v": "Uma mão só, por baixo, ou um quique no chão. Entre adultos, um cabo de vassoura passado em pé."},
+{"n": "encontro", "t": "Passe de peso", "o": "MN", "l": 2, "com": "adulto", "te": "forca", "fo": "ombros centro", "eq": "peso", "d": "3 × 10", "p": ["Frente a frente, a um passo e meio, pés afastados.", "Segurem um saco de areia, um saco de arroz bem fechado ou uma mochila.", "Passem por baixo, com impulso do quadril; quem recebe amortece dobrando os joelhos.", "Depois, passem pelo lado, girando o tronco."], "r": "Expire ao lançar.", "c": "Avise antes de lançar. Nunca na direção do rosto.", "v": "Aumente a distância um passo de cada vez."},
+{"n": "encontro", "t": "Virar o outro", "o": "", "l": 2, "com": "ambos", "cr": "O adulto é quem fica no chão, e deixa virar depois de resistir um pouco.", "te": "forca energia", "fo": "centro inteiro", "d": "5 rodadas", "p": ["Um deita de bruços num colchão, braços e pernas abertos.", "O outro tenta virá-lo de costas, empurrando ombros e quadril.", "Quem está no chão resiste com o corpo pesado.", "Vale um minuto por rodada; troquem. “Para” encerra na hora."], "r": "Sopros curtos; não prendam o ar.", "c": "Sem puxar pescoço, dedos ou articulações. Superfície macia.", "v": "Começando de costas, o objetivo é virar de bruços."},
+{"n": "encontro", "t": "Borboleta a dois", "o": "IO", "l": 1, "com": "ambos", "cr": "A criança só encosta as mãos e conta as respirações.", "te": "flex calma", "fo": "quadril", "d": "1 min para cada um", "p": ["Um senta com as solas dos pés juntas e os joelhos abertos.", "O outro senta atrás, costas com costas ou de joelhos, com as mãos nas coxas dele.", "Na expiração, as mãos só pousam o próprio peso, sem empurrar.", "Quem alonga diz “mais” ou “assim”. Troquem."], "r": "Expirações longas.", "c": "Nunca empurre os joelhos. Com dor no quadril ou na virilha, pare.", "v": "Frente a frente, os dois em borboleta, de mãos dadas."},
+{"n": "encontro", "t": "Dar pé", "o": "MN", "l": 2, "com": "adulto", "te": "forca equil", "fo": "pernas", "eq": "espaco", "d": "4 vezes para cada um", "p": ["Diante de uma mureta ou plataforma firme, na altura da cintura ou pouco mais.", "Quem ajuda agacha, costas retas, e entrelaça os dedos sobre o joelho.", "O outro apoia um pé nas mãos e as mãos no muro; contem até três.", "Quem ajuda sobe com as pernas enquanto o outro se iça. Desçam sentando na borda."], "r": "Expirem no três.", "c": "Muro firme e baixo. Quem ajuda não levanta com as costas.", "v": "Passem os dois o mesmo obstáculo, um ajudando o outro."},
+{"n": "encontro", "t": "Puxar para cima", "o": "MN", "l": 2, "com": "adulto", "te": "forca", "fo": "ombros pernas", "eq": "espaco", "d": "3 vezes para cada um", "p": ["Um fica em cima de uma mureta ou plataforma firme e baixa, joelho no chão.", "Segurem-se pelo punho um do outro, e não pelos dedos.", "Quem está embaixo apoia o pé na parede e conta até três.", "Quem está em cima puxa levando o quadril para trás, sem arquear as costas."], "r": "Expirem no três.", "c": "Plataforma que não se mexa; nada de beirada alta.", "v": "Com as duas mãos e depois com uma."},
+{"n": "encontro", "t": "Atravessar juntos", "o": "", "l": 1, "com": "ambos", "cr": "A criança inventa o percurso.", "te": "equil fluidez", "fo": "inteiro", "d": "4 percursos", "p": ["Montem um percurso: uma linha no chão, um banco firme, almofadas como pedras.", "Atravessem de mãos dadas, um ajudando o outro a não sair do caminho.", "Troquem quem vai na frente.", "No último percurso, um guia só com a voz."], "r": "Natural.", "c": "Só obstáculos baixos e estáveis.", "v": "Atravessem carregando juntos um objeto."},
+);
 const cont = {};
 C.forEach((c,i)=>{Object.assign(c,EXTRA[c.t]||{});c.id=i;c.k=c.n+":"+c.t;cont[c.n]=(cont[c.n]||0)+1;c.num=cont[c.n];
   c.te=c.te.split(" ");c.fo=c.fo.split(" ");c.os=c.o?c.o.split("·"):[];c.eq=c.eq?c.eq.split("|").map(a=>a.split("+")):null;
@@ -1930,8 +1991,8 @@ function tiragem(){
   const usadas = new Set(), res = new Array(slots.length), picks = [], pronto = new Set();
   prepInfo = {}; fixInfo = {};
   /* cartas da trilha: entram primeiro, cada uma no encaixe do seu naipe */
-  const livre=i=>res[i]===undefined&&!slots[i].includes("encontro");
-  const lugar=c=>{ let i=slots.findIndex((s,j)=>livre(j)&&s.length===1&&s[0]===c.n); return i<0?slots.findIndex((s,j)=>livre(j)&&s.includes(c.n)):i; };
+  const livre=(i,enc)=>res[i]===undefined&&slots[i].includes("encontro")===!!enc;
+  const lugar=c=>{ const enc=c.n==="encontro"; let i=slots.findIndex((s,j)=>livre(j,enc)&&s.includes(c.n)&&(enc||s.length===1)); return i<0?slots.findIndex((s,j)=>livre(j,enc)&&s.includes(c.n)):i; };
   const fixas=cartasFixas(NIV), escF=fixas.find(f=>f.origem==="escada");
   /* uma carta de Despertar garantida pela temporada não pode tomar o lugar do preparo que o degrau exige */
   const tiraPreparo=x=>x.n==="despertar"&&escF&&escF.c.req.some(r=>!x.prep.includes(r))&&slots.filter((s,j)=>livre(j)&&s.includes("despertar")).length<2;
@@ -1946,7 +2007,7 @@ function tiragem(){
   for(const i of ordem){
     if(res[i]) continue;
     const ns=slots[i], ehDesp=ns.includes("despertar");
-    let cand=C.filter(c=>ns.includes(c.n)&&nv(c)<=NIV&&serveDupla(c)&&!usadas.has(c.id)&&temEq(c));
+    let cand=C.filter(c=>ns.includes(c.n)&&nv(c)<=NIV&&serveDupla(c)&&!c.so&&!usadas.has(c.id)&&temEq(c));
     if(T&&T.sem){ const calmas=cand.filter(c=>!T.sem(c)); if(calmas.length) cand=calmas; }
     if(ehDesp){ /* o Despertar prepara primeiro o que a carta fixada pela trilha exige */
       const falta=[...reqFix].filter(p=>!pronto.has(p));
@@ -2013,7 +2074,7 @@ function makeCard(c,flipped){
 function mostrarEixos(){
   const E=eixos(), T=tempAtiva();
   const pr=$("#dur").querySelector(`option[value="${durEf()}"]`);
-  const trI=x=>x?`<i>✦ ${T&&T.porta?"clareira":"temporada"}</i>`:"";
+  const trI=x=>x?`<i>✦ ${T&&T.porta?"clareira":T&&T.semana?"semana":"temporada"}</i>`:"";
   $("#eixos").innerHTML=`<span class="lbl">Eixos do dia</span>
     ${chipsTrilha()}
     <span class="eixo"><small>Prática</small><b>${pr?pr.text.split(" (")[0].toLowerCase():""}</b>${trI(T&&(T.dur||T.durDia))}</span>
@@ -2911,9 +2972,62 @@ const ESCADAS = {
     d:["equilibrio:Flamingo","equilibrio:Árvore","equilibrio:Passo do tai chi","equilibrio:Águia","equilibrio:Avião","equilibrio:Meia-lua"],
     nota:"No equilíbrio, “limpa” é sustentar a dose dos dois lados sem pôr o pé no chão."},
   bichos:{nome:"Quatro apoios",desc:"Da lagarta ao jacaré: andar como os bichos, cada vez mais perto do chão.",
-    d:["bicho:Lagarta mede-palmo","bicho:Caranguejo","bicho:Gorila","bicho:Andar do macaco","bicho:Sapo","bicho:Jacaré"]}
+    d:["bicho:Lagarta mede-palmo","bicho:Caranguejo","bicho:Gorila","bicho:Andar do macaco","bicho:Sapo","bicho:Jacaré"]},
+  mao:{nome:"Parada de mão",desc:"Da prancha à parada sem parede: aprender a sustentar o corpo nas mãos, e a sair sem susto.",
+    d:["forca:Prancha respirada", "forca:Flexão pica", "forca:Pés na parede em L", "forca:Coice de burro", "forca:Saída de lado", "forca:Parada de mão na parede", "equilibrio:Parada de mão livre"],
+    nota:"Aqueça punhos e ombros. Chão livre em volta."},
+  trepar:{nome:"Pendurar e trepar",desc:"De ficar pendurado a subir num muro baixo: mãos que seguram e braços que puxam.",
+    d:["forca:Pendurar na barra", "forca:Escápulas penduradas", "forca:Balanço pendurado", "forca:Descida lenta na barra", "caminho:Braquiação", "caminho:Subir num muro baixo"],
+    nota:"Confira a firmeza da barra antes de cada prática."},
+  saltar:{nome:"Saltar e aterrissar",desc:"Primeiro pousar bem, depois saltar longe, alto e certeiro.",
+    d:["caminho:Aterrissagem macia", "caminho:Saltitos", "caminho:Salto em distância", "caminho:Saltar para o degrau", "caminho:Descer do degrau", "caminho:Saltos de patinador", "caminho:Salto de precisão"],
+    nota:"“Limpa” quer dizer pousar sem barulho e sem dor."},
 };
 const TEMPORADAS = {
+  hebert:{nome:"Semana do Método Natural",curto:"Método Natural",dias:7,semana:true,dur:"media",
+    desc:"Georges Hébert, oficial da marinha francesa, organizou no começo do século XX um treino pelos gestos que a vida pede: andar, correr, saltar, andar de quatro, trepar, equilibrar, levantar, lançar, defender-se e nadar. A natação fica de fora.",
+    porDia:[
+      {"nome": "Andar", "frase": "Força para ser útil começa pelo passo.", "cartas": ["principio:Forte para ser útil", "caminho:Andar descalço, atento"]},
+      {"nome": "Correr", "frase": "Devagar o bastante para conversar.", "cartas": ["ar:Caminhada respirada", "caminho:Trote leve"]},
+      {"nome": "Saltar", "frase": "Antes de saltar, aprender a pousar.", "cartas": ["caminho:Aterrissagem macia", "forca:Agachamento livre"]},
+      {"nome": "Andar de quatro", "frase": "O chão como os bichos conhecem.", "cartas": ["principio:Ser o bicho", "bicho:Andar do urso"]},
+      {"nome": "Equilibrar e trepar", "frase": "Um apoio de cada vez.", "cartas": ["caminho:Andar na linha", "forca:Pendurar na barra", "equilibrio:Flamingo"]},
+      {"nome": "Levantar e lançar", "frase": "O peso perto do corpo; o olhar no objeto.", "cartas": ["despertar:Lançar e pegar", "forca:Levantar do chão"]},
+      {"nome": "Defender-se", "frase": "Cair, rolar e levantar.", "cartas": ["chao:Levantada técnica", "bicho:Caranguejo"]}
+    ]},
+  bio:{nome:"Semana da Bioginástica",curto:"Bioginástica",dias:7,semana:true,dur:"media",
+    desc:"A bioginástica, de Orlando Cani, junta respiração, atenção e movimentos inspirados nos animais num fluxo sem pressa.",
+    porDia:[
+      {"nome": "Respirar", "frase": "O ar marca o compasso.", "cartas": ["principio:A respiração conduz", "ar:Respiração 3 por 4"]},
+      {"nome": "Os bichos", "frase": "Imite antes de corrigir.", "cartas": ["principio:Ser o bicho", "bicho:Gato que se espreguiça"]},
+      {"nome": "Fluir", "frase": "Um gesto nasce do anterior.", "cartas": ["principio:Movimento contínuo", "despertar:Onda da coluna"]},
+      {"nome": "Equilíbrio", "frase": "Peso de um pé ao outro.", "cartas": ["equilibrio:Passo do tai chi", "bicho:Cachorro alongando"]},
+      {"nome": "Atenção", "frase": "Estar no que se faz.", "cartas": ["principio:Atenção plena", "bicho:Serpente"]},
+      {"nome": "Impulso", "frase": "Do agachamento ao salto.", "cartas": ["bicho:Sapo", "equilibrio:Flamingo"]},
+      {"nome": "Soltar", "frase": "O movimento também termina.", "cartas": ["principio:Movimento contínuo", "repouso:Relaxamento profundo"]}
+    ]},
+  ioga:{nome:"Semana da Ioga",curto:"Ioga",dias:7,semana:true,dur:"media",
+    desc:"Uma semana com as posturas e respirações do baralho que vêm da ioga: firmeza, conforto e atenção.",
+    porDia:[
+      {"nome": "Firme e confortável", "frase": "A postura que se pode habitar.", "cartas": ["principio:Firme e confortável", "postura:Montanha"]},
+      {"nome": "A respiração", "frase": "Primeiro o ar, depois a forma.", "cartas": ["ar:Respiração completa", "postura:Cadeira"]},
+      {"nome": "Força calma", "frase": "Pés firmes, ombros soltos.", "cartas": ["despertar:Saudação ao sol", "postura:Guerreiro I"]},
+      {"nome": "Não ferir", "frase": "Parar antes da dor.", "cartas": ["principio:Não ferir", "postura:Triângulo"]},
+      {"nome": "O olhar", "frase": "Um ponto parado ajuda o corpo.", "cartas": ["principio:Ponto do olhar", "equilibrio:Árvore"]},
+      {"nome": "Sentado", "frase": "Dobrar e girar sem puxar.", "cartas": ["ar:Narinas alternadas", "postura:Torção sentada"]},
+      {"nome": "Aquietar", "frase": "Não fazer nada também se aprende.", "cartas": ["postura:Pinça sentada", "repouso:Borboleta deitada"]}
+    ]},
+  cali:{nome:"Semana da Calistenia",curto:"Calistenia",dias:7,semana:true,dur:"media",
+    desc:"Força com o próprio peso, do grego kalós (belo) e sthénos (força): poucos movimentos, bem feitos, em progressão.",
+    porDia:[
+      {"nome": "Progressão", "frase": "O degrau certo é o que sai bem.", "cartas": ["principio:Progressão", "forca:Flexão inclinada"]},
+      {"nome": "Pernas", "frase": "Descer até onde o controle vai.", "cartas": ["forca:Agachamento livre", "despertar:Polichinelo"]},
+      {"nome": "Centro", "frase": "O tronco inteiro numa linha.", "cartas": ["forca:Prancha respirada", "despertar:Punhos prontos"]},
+      {"nome": "Puxar", "frase": "Para cada empurrão, um puxão.", "cartas": ["forca:Remada na toalha", "despertar:Escápulas ativas"]},
+      {"nome": "Costas", "frase": "A parte de trás também trabalha.", "cartas": ["forca:Y-T-W deitado", "ar:Respirar no esforço"]},
+      {"nome": "Uma perna", "frase": "Um lado de cada vez.", "cartas": ["forca:Afundo alternado", "principio:Amplitude completa"]},
+      {"nome": "Forma", "frase": "Melhor menos e inteiro.", "cartas": ["principio:Corpo em bloco", "forca:Super-homem", "repouso:Desaquecer em pé"]}
+    ]},
   /* a porta de entrada: usa o motor das temporadas, com as cartas marcadas dia a dia */
   porta:{nome:"Primeira clareira",dias:14,porta:true,suspende:true,niv:1,
     desc:"Catorze dias de prática para conhecer o baralho, começando do começo. Curtas na primeira semana, sem pedir nenhum equipamento nas cartas marcadas.",
@@ -3003,9 +3117,9 @@ function garantidasHoje(niv){
 }
 function cartasFixas(niv){
   /* a temporada escolhe primeiro; a escada, se perder o encaixe do seu naipe, ocupa outro */
-  const f=gruposHoje(niv).map(g=>({c:g[0],alts:g,origem:"temporada",rotulo:tempAtiva().porta?"primeira clareira":"temporada"}));
+  const f=gruposHoje(niv).map(g=>({c:g[0],alts:g,origem:"temporada",rotulo:tempAtiva().porta?"primeira clareira":tempAtiva().semana?"semana":"temporada"}));
   const c=degrauAtual();
-  if(c&&!escadaSuspensa()&&temEq(c)) f.push({c,origem:"escada",rotulo:`escada · degrau ${TR.esc.deg+1}`});
+  if(c&&!escadaSuspensa()&&temEq(c)&&serveDupla(c)) f.push({c,origem:"escada",rotulo:`escada · degrau ${TR.esc.deg+1}`});
   return f;
 }
 function chipsTrilha(){
@@ -3013,7 +3127,7 @@ function chipsTrilha(){
   if(TR.esc){ const E=ESCADAS[TR.esc.id], c=degrauAtual();
     h+=`<button class="eixo trilha" data-trilha title="Abrir as trilhas"><small>Escada</small><b>${E.nome} ${TR.esc.deg+1}/${E.d.length}</b>${escadaSuspensa()?"<i>em pausa hoje</i>":c&&!temEq(c)?"<i>falta equipamento</i>":prontoSubir()?"<i>↑ pronta para subir</i>":""}</button>`; }
   if(TR.temp){ const T=TEMPORADAS[TR.temp.id];
-    h+=`<button class="eixo trilha" data-trilha title="Abrir as trilhas"><small>${T.porta?"Primeira":"Temporada"}</small><b>${T.porta?"clareira":T.curto||T.nome}</b><i>dia ${diaTemp()}/${T.dias}</i></button>`; }
+    h+=`<button class="eixo trilha" data-trilha title="Abrir as trilhas"><small>${T.porta?"Primeira":T.semana?"Semana":"Temporada"}</small><b>${T.porta?"clareira":T.curto||T.nome}</b><i>dia ${diaTemp()}/${T.dias}</i></button>`; }
   return h;
 }
 function abrirTrilhas(){ document.querySelector('.f-abas [data-tab="desafios"]').click(); scrollTo({top:0,behavior:"smooth"}); }
@@ -3050,6 +3164,7 @@ function htmlEscada(id){
   const c=degrauAtual(), L=limpasDe(id,deg), hoje=L.includes(hojeISO), pronta=L.length>=LIMPAS_PARA_SUBIR, ult=deg===E.d.length-1;
   const naTir=c&&cartasDia.includes(c);
   const estado=escadaSuspensa()?`<p class="small tr-aviso">${tempAtiva().porta?"A Primeira clareira":"A temporada "+tempAtiva().nome} deixa a escada em pausa: hoje a carta do degrau não entra na tiragem.</p>`
+    :c&&!serveDupla(c)?`<p class="small tr-aviso">Esta escada é a dois: escolha “A dois, com adulto” em Com quem, na Tiragem do dia.</p>`
     :c&&!temEq(c)?`<p class="small tr-aviso">Este degrau precisa de ${eqTexto(c,"nome").toLowerCase()}, que não está na sua lista de equipamentos. Marque o equipamento em “Ajustar a tiragem” ou pule o degrau.</p>`
     :`<p class="small">${naTir?"A carta do degrau já está na tiragem de hoje.":"A carta do degrau entra na tiragem de hoje."}</p>`;
   return `<article class="desafio ativo tr-esc" data-esc="${id}">${cab}
@@ -3068,20 +3183,20 @@ function htmlEscada(id){
 }
 function htmlTemporada(id){
   const T=TEMPORADAS[id], at=TR.temp&&TR.temp.id===id, conc=(TR.concl.temporadas[id]||[]).length;
-  const fixa=[T.dur?"prática curta":"",T.niv?"nível suave":"",T.foco?"foco "+FOCOS[T.foco].toLowerCase():"",T.temas?"tema "+T.temas.map(t=>TEMAS[t].toLowerCase()).join(" e "):""].filter(Boolean).join(" · ");
+  const fixa=[T.dur?"prática "+(T.dur==="curta"?"curta":"média"):"",T.niv?"nível suave":"",T.foco?"foco "+FOCOS[T.foco].toLowerCase():"",T.temas?"tema "+T.temas.map(t=>TEMAS[t].toLowerCase()).join(" e "):""].filter(Boolean).join(" · ");
   const cab=`<div class="d-cab"><h3>${T.nome}</h3><span class="small">${T.dias} dias</span></div><p class="small">${T.desc}</p><p class="small tr-fixa">Fixa: ${fixa}</p>`;
   if(!at){
     const acabou=TR.ultimaTemp&&TR.ultimaTemp.id===id&&diasEntre(TR.ultimaTemp.fim,hojeISO)<=7;
     return `<article class="desafio" data-temp="${id}">${cab}
-    ${acabou?`<p class="small d-ok">Temporada concluída em ${dataCurta(TR.ultimaTemp.fim)} ✓${T.teste?" Faça o teste de sentar e levantar para comparar com o do início.":""}</p>`:conc?`<p class="small d-ok">Concluída ${conc} ${conc>1?"vezes":"vez"} ✓</p>`:""}
-    <div class="d-btns"><button class="btn" data-acao="entrar">${conc?"Recomeçar a temporada":"Começar a temporada"}</button></div></article>`;
+    ${acabou?`<p class="small d-ok">${T.semana?"Semana":"Temporada"} concluída em ${dataCurta(TR.ultimaTemp.fim)} ✓${T.teste?" Faça o teste de sentar e levantar para comparar com o do início.":""}</p>`:conc?`<p class="small d-ok">Concluída ${conc} ${conc>1?"vezes":"vez"} ✓</p>`:""}
+    <div class="d-btns"><button class="btn" data-acao="entrar">${conc?(T.semana?"Recomeçar a semana":"Recomeçar a temporada"):(T.semana?"Começar a semana":"Começar a temporada")}</button></div></article>`;
   }
   const dia=diaTemp(), feitos=diasPraticadosDesde(TR.temp.ini,hojeISO)+(praticou(hojeISO)?1:0);
   const segs=Array.from({length:T.dias},(_,i)=>`<i class="${i<feitos?"cheio":i===feitos?"vez":""}"></i>`).join("");
   const g=garantidasHoje(nivEf());
   const teste=T.teste&&(dia===1||dia===T.dias)&&!testes.srt.some(r=>r.d===hojeISO);
   return `<article class="desafio ativo" data-temp="${id}">${cab}
-    <div class="tr-atual"><small>Dia ${dia} de ${T.dias}</small><b>Garantidas hoje</b><span class="small">${g.length?g.map(c=>`<button class="link" data-acao="carta" data-k="${esc(c.k)}">${c.t}</button>`).join(" · "):"nenhuma com o seu equipamento"}</span></div>
+    <div class="tr-atual"><small>Dia ${dia} de ${T.dias}</small><b>${T.porDia?T.porDia[dia-1].nome:"Garantidas hoje"}</b>${T.porDia?`<span class="small">${T.porDia[dia-1].frase}</span>`:""}<span class="small">${g.length?g.map(c=>`<button class="link" data-acao="carta" data-k="${esc(c.k)}">${c.t}</button>`).join(" · "):"nenhuma com o seu equipamento"}</span></div>
     ${teste?`<p class="small tr-aviso">${dia===1?"Primeiro dia":"Último dia"}: faça o teste de sentar e levantar, logo abaixo, nesta mesma aba.</p>`:""}
     ${T.suspende&&TR.esc?`<p class="small">Enquanto durar, a escada ${ESCADAS[TR.esc.id].nome} fica em pausa.</p>`:""}
     <div class="j-barra d-dias" role="progressbar" aria-valuemin="0" aria-valuemax="${T.dias}" aria-valuenow="${feitos}" aria-label="Dias de prática">${segs}</div>
@@ -3090,9 +3205,11 @@ function htmlTemporada(id){
 function renderTrilhas(){
   if(!$("#tr-escadas")) return;
   const ordE=Object.keys(ESCADAS).sort((a,b)=>(TR.esc&&TR.esc.id===b?1:0)-(TR.esc&&TR.esc.id===a?1:0));
-  const ordT=Object.keys(TEMPORADAS).filter(k=>!TEMPORADAS[k].porta).sort((a,b)=>(TR.temp&&TR.temp.id===b?1:0)-(TR.temp&&TR.temp.id===a?1:0));
-  $("#tr-escadas").innerHTML=ordE.map(htmlEscada).join("");
+  const ordT=Object.keys(TEMPORADAS).filter(k=>!TEMPORADAS[k].porta&&!TEMPORADAS[k].semana).sort((a,b)=>(TR.temp&&TR.temp.id===b?1:0)-(TR.temp&&TR.temp.id===a?1:0));
+  $("#tr-escadas").innerHTML=ordE.filter(k=>!ESCADAS[k].dois).map(htmlEscada).join("");
+  $("#tr-dois").innerHTML=ordE.filter(k=>ESCADAS[k].dois).map(htmlEscada).join("");
   $("#tr-temp").innerHTML=ordT.map(htmlTemporada).join("");
+  $("#tr-semanas").innerHTML=Object.keys(TEMPORADAS).filter(k=>TEMPORADAS[k].semana).sort((a,b)=>(TR.temp&&TR.temp.id===b?1:0)-(TR.temp&&TR.temp.id===a?1:0)).map(htmlTemporada).join("");
   $("#tr-porta").innerHTML=htmlPorta();
 }
 /* ---------- Primeira clareira: convite, dia e fim ----------
@@ -3143,14 +3260,15 @@ $("#porta").addEventListener("click",clicouPorta);
 $("#tr-porta").addEventListener("click",clicouPorta);
 function comecarEscada(id,deg){
   if(TR.esc&&TR.esc.id!==id&&!confirm(`Trocar a escada ${ESCADAS[TR.esc.id].nome} por ${ESCADAS[id].nome}? O que você registrou na outra fica guardado.`)) return;
+  if(id==="acro"&&!confirm((deg?"Começar no meio da escada só faz sentido para quem já voou com segurança. ":"")+"Acroyoga pede um terceiro olhando, chão macio e nenhuma lesão de pescoço, coluna, ombro, punho ou joelho. Continuar?")) return;
   TR.esc={id,deg,ini:hojeISO}; mudouTrilha();
 }
-$("#tr-escadas").addEventListener("click",e=>{
+const clicouEscada=e=>{
   const b=e.target.closest("[data-acao]"); if(!b) return;
   const id=b.closest("[data-esc]").dataset.esc, ac=b.dataset.acao, at=TR.esc&&TR.esc.id===id;
   if(ac==="entrar") comecarEscada(id,0);
   else if(ac==="deg"){ const n=+b.dataset.n;
-    if(at){ if(n!==TR.esc.deg&&confirm(`Ir para o degrau ${n+1} (${porChave[ESCADAS[id].d[n]].t})?`)){ TR.esc.deg=n; mudouTrilha(); } }
+    if(at){ if(n!==TR.esc.deg&&confirm(`${id==="acro"&&n>TR.esc.deg+1?"Pular degraus na acroyoga é arriscado. ":""}Ir para o degrau ${n+1} (${porChave[ESCADAS[id].d[n]].t})?`)){ TR.esc.deg=n; mudouTrilha(); } }
     else comecarEscada(id,n); }
   else if(ac==="ver"){ const c=degrauAtual(); if(c) abrir(c); }
   else if(ac==="limpa") marcarLimpa(!limpasDe(id,TR.esc.deg).includes(hojeISO));
@@ -3158,8 +3276,10 @@ $("#tr-escadas").addEventListener("click",e=>{
   else if(ac==="descer") subir(-1);
   else if(ac==="pular") subir(1);
   else if(ac==="sair"){ if(confirm(`Deixar a escada ${ESCADAS[id].nome}? O que você registrou fica guardado.`)){ TR.esc=null; mudouTrilha(); } }
-});
-$("#tr-temp").addEventListener("click",e=>{
+};
+$("#tr-escadas").addEventListener("click",clicouEscada);
+$("#tr-dois").addEventListener("click",clicouEscada);
+const clicouTemporada=e=>{
   const b=e.target.closest("[data-acao]"); if(!b) return;
   const id=b.closest("[data-temp]").dataset.temp, ac=b.dataset.acao;
   if(ac==="carta"){ const c=porChave[b.dataset.k]; if(c) abrir(c); }
@@ -3167,8 +3287,10 @@ $("#tr-temp").addEventListener("click",e=>{
     if(TR.temp&&!confirm(`Encerrar a temporada ${TEMPORADAS[TR.temp.id].nome} e começar ${TEMPORADAS[id].nome}?`)) return;
     TR.temp={id,ini:hojeISO}; mudouTrilha();
   }
-  else if(ac==="sair"){ if(confirm(`Encerrar a temporada ${TEMPORADAS[id].nome} antes do fim?`)){ TR.temp=null; mudouTrilha(); } }
-});
+  else if(ac==="sair"){ if(confirm(`Encerrar ${TEMPORADAS[id].nome} antes do fim?`)){ TR.temp=null; mudouTrilha(); } }
+};
+$("#tr-temp").addEventListener("click",clicouTemporada);
+$("#tr-semanas").addEventListener("click",clicouTemporada);
 /* na ficha da carta do degrau: registrar que saiu limpa */
 function notaEscada(c){
   if(!TR.esc||degrauAtual()!==c) return "";
