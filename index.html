@@ -259,6 +259,14 @@ dialog.aula[open]{display:flex}
 .emblem svg.fig{width:94%;height:100%;max-width:none;max-height:100%;opacity:1}
 .m-fig{color:var(--c);height:140px;margin:8px 0 2px}
 .m-fig svg{width:100%;height:100%}
+.m-fig.acro{height:auto}
+.m-fig.acro svg{height:210px}
+.acro .base{color:var(--ink)} .acro .voador{color:var(--c,#94455f)} .acro .guardiao{color:var(--muted);opacity:.55}
+.acro g line{stroke:currentColor;stroke-width:3.4;stroke-linecap:round}
+.acro circle.cab{fill:currentColor}
+.acro .solo{stroke:var(--line);stroke-width:1.6}
+.acro-leg{display:flex;justify-content:center;gap:14px;margin:2px 0 0;font-size:13px}
+.acro-leg span::before{content:"● "}
 .a-fig{color:var(--c);height:clamp(120px,26vh,210px);margin:8px 0 6px}
 .a-fig svg{width:100%;height:100%}
 .folha{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
@@ -736,6 +744,7 @@ dialog.f-noti::backdrop{background:rgba(20,16,12,.55)}
       <li><b>O peso vem aos poucos.</b> Nas cartas de carregar e sustentar, comecem só levantando e baixando, depois poucos passos.</li>
       <li><b>Com criança, é ela quem decide o toque e a hora de acabar.</b> Quem ajusta a força é o adulto.</li>
       <li><b>Espaço livre e chão macio</b> nas cartas de luta, de carregar e de voo.</li>
+      <li><b>Voo pede três:</b> na acroyoga, um terceiro olha e protege a cabeça de quem está no alto.</li>
     </ul>
     <p class="small">Estes cuidados ficam também em ⚙ Configurações → Como usar.</p>
   </div>
@@ -766,11 +775,13 @@ dialog.f-noti::backdrop{background:rgba(20,16,12,.55)}
       <li><b>O peso vem aos poucos.</b> Nas cartas de carregar e sustentar, comecem só levantando e baixando, depois poucos passos.</li>
       <li><b>Com criança, é ela quem decide o toque e a hora de acabar.</b> Quem ajusta a força é o adulto.</li>
       <li><b>Espaço livre e chão macio</b> nas cartas de luta, de carregar e de voo.</li>
+      <li><b>Voo pede três:</b> na acroyoga, um terceiro olha e protege a cabeça de quem está no alto.</li>
     </ul>
     <h3>Trilhas</h3>
     <p>A aba Trilhas dá direção à tiragem sem tirar dela a surpresa. Uma <b>escada</b> é uma progressão de habilidade (Empurrar, Puxar, Pernas, Centro, Coluna para trás, Chão, Equilíbrio, Quatro apoios, Parada de mão, Pendurar e trepar, Saltar e aterrissar e, a dois, Acroyoga), e cada degrau é uma carta do baralho. Enquanto a escada estiver ativa, a carta do seu degrau entra todo dia na aula, no encaixe do naipe dela, e o Despertar traz o preparo que ela pede. Dá para começar de qualquer degrau. Quando a carta sair limpa, na dose toda e com boa forma, toque em “Saiu limpa hoje”, na ficha da carta ou na própria escada. Com dois dias assim, o próximo degrau fica pronto, mas só sobe quando você decide, e dá para descer quando quiser. Uma <b>temporada</b> dura catorze dias de prática: fixa o foco e o tema, garante uma ou duas cartas por dia e deixa o resto para o sorteio. Coluna de quem passa o dia sentado, Voltar ao chão (que começa e termina com o teste de sentar e levantar) e Noite e sono (curta e suave, com a escada em pausa). Uma escada e uma temporada de cada vez; as duas aparecem nos eixos do dia, e as cartas que elas puseram na aula vêm marcadas acima de cada encaixe.</p>
     <p>A <b>Primeira clareira</b> é a porta de entrada: catorze dias de prática, contando só os dias em que você marca uma carta. Na primeira semana a aula é curta e as seis cartas já vêm escolhidas; na segunda, ela é média, com duas ou três cartas marcadas e o resto sorteado. O nível fica suave e as cartas marcadas não pedem equipamento. Enquanto dura, ela ocupa o lugar da temporada e a escada fica em pausa. A dois, a carta do Encontro toma o encaixe dela. Ao fim, dá para recomeçar quando quiser, na aba Trilhas.</p>
     <p>As <b>semanas de tradição</b> são sete dias de prática, em aula média, com cartas marcadas do Método Natural de Hébert, da bioginástica, da ioga ou da calistenia; ocupam o lugar da temporada. Cartas acima do seu nível ou sem o equipamento ficam de fora.</p>
+    <p>A <b>acroyoga</b> é só entre adultos e só pela escada: essas cartas não caem no sorteio. Escolha “A dois, com adulto”, tenha um terceiro olhando e chão macio, comece perto do chão e só suba com a base firme. Não façam com gravidez ou lesão de pescoço, coluna, ombro, punho ou joelho.</p>
     <h3>Desafios e conquistas</h3>
     <p>Mais abaixo, na mesma aba, ficam os desafios extras de 30 dias, que correm junto com o baralho, em três grupos. No corpo: Cócoras 30/30 (inspirado em Ido Portal), Pendurar todo dia, Uma perna só, Prancha somada e Flexões espalhadas. Na mente e na respiração: Respiração lenta, Meditação diária e Acordar sem tela. No dia a dia: Chão sem mãos, Lanches de movimento, Descalço, Caminhada ao ar livre e Viver no chão. Os de tempo têm um cronômetro que soma o tempo do dia; os de repetições, um contador. Uma vez por mês, o teste de sentar e levantar dá uma nota de 0 a 10, para acompanhar a evolução. As conquistas reconhecem o caminho: completar todas as cartas de um naipe, atingir as metas da jornada, recomeçar depois de uma pausa, concluir um desafio.</p>
     <h3>Treino de respiração</h3>
@@ -1183,10 +1194,14 @@ fSomIniciar("clareira");
 /* NOTÍCIAS deste app: a mais recente primeiro. A cada atualização, acrescente uma no topo
    (id = data AAAA-MM-DD; -b, -c... se houver mais de uma no mesmo dia). */
 const NOTICIAS = [
+  {id:"2026-12-29-acroyoga", titulo:"Acroyoga, para duas pessoas adultas", itens:[
+    "Uma escada de sete degraus, com desenhos animados, sempre com um terceiro olhando.",
+    "Ainda sem revisão de quem pratica: aprendam com um instrutor."
+  ]},
   {id:"2026-12-29-restante", titulo:"Novas escadas, semanas e a dois", itens:[
     "Três escadas novas: Parada de mão, Pendurar e trepar, Saltar e aterrissar.",
     "Semanas de tradição, nas Trilhas: Método Natural, Bioginástica, Ioga e Calistenia, sete dias cada.",
-    "No Encontro, cartas de puxar, carregar, lançar, lutar brincando e ajudar."
+    "No Encontro, cartas de puxar, carregar, lançar, lutar brincando e ajudar. E a escada de Acroyoga, entre adultos, com um terceiro olhando."
   ]},
   {id:"2026-12-29-porta", titulo:"Primeira clareira", itens:[
     "Uma porta de entrada de catorze dias para conhecer o baralho do começo: seis cartas já escolhidas na primeira semana, e o sorteio entrando aos poucos na segunda.",
@@ -1764,7 +1779,68 @@ function pose(c){
   const j1=vai(q,th1,LEN.coxa), p1=vai(j1,sh1,LEN.canela), j2=vai(q,th2,LEN.coxa), p2=vai(j2,sh2,LEN.canela);
   return {q,o,pe,cab,c1,m1,c2,m2,j1,p1,j2,p2,m};
 }
+/* ---------- acroyoga: base, voador e guardião em movimento ----------
+   Cada boneco é [quadril x, y, ângulo do tronco, mão 1, mão 2, pé 1, pé 2, lado do joelho, lado do cotovelo];
+   y para cima, chão em 0. Cotovelos e joelhos saem da conta (dois segmentos até o alvo). */
+const ACRO_BASE = (p1,p2,h1,h2) => [0,4,180,h1,h2,p1,p2,1,1];
+const EM_PE = (x,h1,h2,t=95,joelho=1) => [x,31,t,h1,h2,[x-3,0],[x+4,0],joelho,-1];
+const G = (x,alvo,t) => [x,30,t,alvo,[alvo[0],alvo[1]-4],[x-7,0],[x+7,0],t>90?1:-1,t>90?-1:1];
+const PERNAS_ALTO = [[-1.5,36],[1.5,36]], PEITO = [[5,21],[8,22]], CHAO_B = [[-14,2],[-12,2]];
+const QUADRIS = {b:ACRO_BASE([7,27],[9,28],[-9,20],[-9,20]), v:EM_PE(10,[-9,20],[-9,20],118), g:G(34,[14,44],112)};
+const AVIAO = {b:ACRO_BASE(...PERNAS_ALTO,[-25,22],[-23,22]), v:[0,39,180,[-25,22],[-23,22],[31,41],[31,37],1,1], g:G(20,[0,37],118)};
+const SOLTO = {b:AVIAO.b, v:[0,39,178,[-44,52],[-45,46],[31,42],[31,38],1,1], g:AVIAO.g};
+const ACRO = {
+"Base, voador e guardião":[
+  {b:ACRO_BASE(...PERNAS_ALTO,[-14,2],[-12,2]), v:EM_PE(19,[14,32],[16,32],95), g:G(-40,[-16,40],70)},
+  {b:ACRO_BASE(...PERNAS_ALTO,[-14,2],[-12,2]), v:EM_PE(19,[1,37],[3,37],128), g:G(-40,[-14,46],70)}],
+"Pés nos quadris":[
+  QUADRIS,
+  {b:ACRO_BASE([5,27],[7,28],[-20,23],[-18,23]), v:[7,29,144,[-20,23],[-18,23],[24,0],[28,0],1,1], g:G(36,[10,34],112)}],
+"Descidas e saídas":[
+  AVIAO,
+  {b:ACRO_BASE(...PEITO,[-12,22],[-10,22]), v:[9,32,135,[-12,22],[-10,22],[14,2],[30,14],1,-1], g:G(32,[11,34],112)},
+  QUADRIS],
+"Aviãozinho":[QUADRIS, AVIAO, SOLTO, AVIAO],
+"Pássaro":[
+  AVIAO, SOLTO,
+  {b:AVIAO.b, v:[0,39,163,[-4,46],[-2,42],[30,48],[30,44],1,1], g:AVIAO.g}],
+"Trono":[
+  {b:ACRO_BASE([1,21],[4,22],[-10,24],[-9,23]), v:[3,25,96,[-10,25],[-9,24],[12,0],[16,0],1,-1], g:G(-34,[-6,42],72)},
+  {b:ACRO_BASE(...PERNAS_ALTO,[-14,2],[-12,2]), v:[0,39,90,[10,44],[12,44],[3,21],[5,23],1,-1], g:G(-34,[-6,52],72)}],
+"Estrela":[
+  {b:ACRO_BASE([-4,25],[-2,25],[-9,9],[-7,9]), v:[-27,33,-20,[-9,9],[-7,9],[-37,0],[-33,0],1,-1], g:G(2,[-22,36],112)},
+  {b:ACRO_BASE(...PERNAS_ALTO,[-11,19],[-9,19]), v:[-8,61,288,[-11,19],[-9,19],[-38,52],[-37,48],-1,-1], g:G(26,[-6,61],108)},
+  {b:ACRO_BASE(...PERNAS_ALTO,[-11,19],[-9,19]), v:[0,64,270,[-11,19],[-9,19],[-20,89],[20,89],1,-1], g:G(26,[2,63],108)}]
+};
+function juntas([x,y,t,h1,h2,p1,p2,kj,kc]){
+  const q={x,y}, o=vai(q,t,LEN.tronco), pe=vai(o,t,LEN.pescoco), cab=vai(pe,t,LEN.cabeca);
+  const membro=(a,[bx,by],l1,l2,lado)=>{
+    const dx=bx-a.x, dy=by-a.y, d=Math.max(Math.abs(l1-l2)+.1,Math.min(l1+l2-.01,Math.hypot(dx,dy))), dir=Math.atan2(dy,dx)*180/Math.PI;
+    const meio=vai(a,dir+lado*Math.acos((l1*l1+d*d-l2*l2)/(2*l1*d))*180/Math.PI,l1);
+    return [meio,vai(a,dir,d)];
+  };
+  const [c1,m1]=membro(o,h1,LEN.braco,LEN.antebraco,kc), [c2,m2]=membro(o,h2,LEN.braco,LEN.antebraco,kc);
+  const [j1,e1]=membro(q,p1,LEN.coxa,LEN.canela,kj), [j2,e2]=membro(q,p2,LEN.coxa,LEN.canela,kj);
+  return {q,o,pe,cab,c1,m1,c2,m2,j1,p1:e1,j2,p2:e2};
+}
+function figuraAcro(c,cls){
+  const quadros=ACRO[c.t].map(k=>({g:juntas(k.g),b:juntas(k.b),v:juntas(k.v)}));
+  /* quem pede menos movimento vê só a posição final */
+  const final=c.t==="Descidas e saídas"?0:quadros.length-1;
+  const seq=[]; quadros.forEach((_,i)=>seq.push(i,i)); seq.push(0);
+  const anim=(attr,val)=>reduz?"":`<animate attributeName="${attr}" values="${seq.map(i=>val(i)).join(";")}" dur="${quadros.length*2.6}s" repeatCount="indefinite"/>`;
+  const PARES=[["o","c2"],["c2","m2"],["q","j2"],["j2","p2"],["q","o"],["o","pe"],["q","j1"],["j1","p1"],["o","c1"],["c1","m1"]];
+  const boneco=(quem,classe)=>{
+    const n=(v)=>v.toFixed(1), P=quadros[final][quem];
+    const linhas=PARES.map(([a,b])=>`<line x1="${n(P[a].x)}" y1="${n(-P[a].y)}" x2="${n(P[b].x)}" y2="${n(-P[b].y)}">${anim("x1",i=>n(quadros[i][quem][a].x))}${anim("y1",i=>n(-quadros[i][quem][a].y))}${anim("x2",i=>n(quadros[i][quem][b].x))}${anim("y2",i=>n(-quadros[i][quem][b].y))}</line>`).join("");
+    return `<g class="${classe}">${linhas}<circle class="cab" cx="${n(P.cab.x)}" cy="${n(-P.cab.y)}" r="${LEN.cabeca}">${anim("cx",i=>n(quadros[i][quem].cab.x))}${anim("cy",i=>n(-quadros[i][quem].cab.y))}</circle></g>`;
+  };
+  const todos=quadros.flatMap(f=>Object.values(f).flatMap(P=>Object.values(P)));
+  const x0=Math.min(...todos.map(p=>p.x))-8, x1=Math.max(...todos.map(p=>p.x))+8, topo=Math.max(...todos.map(p=>p.y))+8;
+  return `<svg class="${cls} acro" viewBox="${x0.toFixed(1)} ${(-topo).toFixed(1)} ${(x1-x0).toFixed(1)} ${(topo+5).toFixed(1)}" role="img" aria-label="${c.t}: base, voador e guardião"><line class="solo" x1="${x0}" y1="1.5" x2="${x1}" y2="1.5"/>${boneco("g","guardiao")}${boneco("b","base")}${boneco("v","voador")}</svg><p class="acro-leg"><span class="base">base</span><span class="voador">voador</span><span class="guardiao">guardião</span></p>`;
+}
 function figura(c,cls="fig"){
+  if(ACRO[c.t]) return figuraAcro(c,cls);
   const P=pose(c); if(!P) return "";
   const m=P.m, chao=!m.has("nochao");
   const nomes=["q","o","pe","cab","c1","m1","c2","m2","j1","p1","j2","p2"];
@@ -1857,6 +1933,12 @@ C.push(
 {"n": "encontro", "t": "Dar pé", "o": "MN", "l": 2, "com": "adulto", "te": "forca equil", "fo": "pernas", "eq": "espaco", "d": "4 vezes para cada um", "p": ["Diante de uma mureta ou plataforma firme, na altura da cintura ou pouco mais.", "Quem ajuda agacha, costas retas, e entrelaça os dedos sobre o joelho.", "O outro apoia um pé nas mãos e as mãos no muro; contem até três.", "Quem ajuda sobe com as pernas enquanto o outro se iça. Desçam sentando na borda."], "r": "Expirem no três.", "c": "Muro firme e baixo. Quem ajuda não levanta com as costas.", "v": "Passem os dois o mesmo obstáculo, um ajudando o outro."},
 {"n": "encontro", "t": "Puxar para cima", "o": "MN", "l": 2, "com": "adulto", "te": "forca", "fo": "ombros pernas", "eq": "espaco", "d": "3 vezes para cada um", "p": ["Um fica em cima de uma mureta ou plataforma firme e baixa, joelho no chão.", "Segurem-se pelo punho um do outro, e não pelos dedos.", "Quem está embaixo apoia o pé na parede e conta até três.", "Quem está em cima puxa levando o quadril para trás, sem arquear as costas."], "r": "Expirem no três.", "c": "Plataforma que não se mexa; nada de beirada alta.", "v": "Com as duas mãos e depois com uma."},
 {"n": "encontro", "t": "Atravessar juntos", "o": "", "l": 1, "com": "ambos", "cr": "A criança inventa o percurso.", "te": "equil fluidez", "fo": "inteiro", "d": "4 percursos", "p": ["Montem um percurso: uma linha no chão, um banco firme, almofadas como pedras.", "Atravessem de mãos dadas, um ajudando o outro a não sair do caminho.", "Troquem quem vai na frente.", "No último percurso, um guia só com a voz."], "r": "Natural.", "c": "Só obstáculos baixos e estáveis.", "v": "Atravessem carregando juntos um objeto."},
+{"n": "encontro", "t": "Base, voador e guardião", "o": "", "l": 1, "com": "adulto", "so": true, "te": "equil calma", "fo": "inteiro", "d": "5 min", "p": ["Três papéis: a base fica deitada, o voador sobe e o guardião olha e protege.", "Combinem as palavras: “pronto”, “subo”, “desce” e “para”. “Para” vale para os três.", "O guardião fica de lado, mãos perto do tronco do voador, cuidando da cabeça e do pescoço.", "A base deita e ergue as pernas na vertical, sobre o quadril; o voador aperta as solas com as mãos para sentir os ossos empilhados."], "r": "Calma; falem enquanto respiram.", "c": "Colchão ou grama, longe de móveis e paredes, sem anéis e relógios. Não façam com gravidez ou lesão de pescoço, coluna, ombro, punho ou joelho.", "v": "Revezem os três papéis."},
+{"n": "encontro", "t": "Pés nos quadris", "o": "", "l": 2, "com": "adulto", "so": true, "te": "equil forca", "fo": "pernas centro", "d": "4 vezes para cada um", "p": ["A base deita e apoia os pés, um pouco abertos, nos ossos do quadril do voador, dedos para fora.", "Os dois se dão as mãos, braços estendidos.", "O voador se inclina à frente, corpo reto como uma prancha, ainda com os pés no chão.", "A base recebe o peso nas pernas quase verticais. Voltem devagar."], "r": "O voador respira sem prender.", "c": "Sempre com o guardião. Peso parecido entre base e voador.", "v": "Tirem os calcanhares do voador do chão por um instante."},
+{"n": "encontro", "t": "Descidas e saídas", "o": "", "l": 2, "com": "adulto", "so": true, "te": "equil fluidez", "fo": "inteiro", "d": "6 descidas", "p": ["Do voo baixo, a descida normal: a base dobra os joelhos e o voador volta a pisar.", "Se perder o equilíbrio à frente, o voador solta as mãos só para apoiar os pés no chão, um de cada vez.", "A base nunca chuta o voador: dobra as pernas e o acompanha.", "Ensaiem de propósito, com o guardião, até a saída virar reflexo."], "r": "Expirem na descida.", "c": "Só avancem para o voo quando as saídas saírem calmas.", "v": "O guardião diz “desce” sem avisar, e a dupla responde."},
+{"n": "encontro", "t": "Pássaro", "o": "", "l": 3, "com": "adulto", "so": true, "te": "equil flex", "fo": "coluna centro", "d": "3 voos de 20 s", "p": ["Partam do Aviãozinho firme, com os pés da base no quadril.", "Soltem as mãos.", "O voador abre o peito, leva os braços para trás e olha à frente, alongando do topo da cabeça aos pés.", "Para descer, deem as mãos de novo antes de a base dobrar os joelhos."], "r": "O voador respira no peito; a base, calma.", "c": "Só depois de um Aviãozinho estável em vários dias. Guardião ao lado. Com dor na lombar, não arqueiem.", "v": "A base leva as pernas um pouco de um lado para o outro."},
+{"n": "encontro", "t": "Trono", "o": "", "l": 3, "com": "adulto", "so": true, "te": "equil forca", "fo": "pernas centro", "d": "3 subidas de 15 s", "p": ["A base deita, pés prontos para receber os glúteos do voador (não a lombar), como um assento.", "O voador fica de costas para a base, segura as mãos dela e senta nos pés.", "A base estende as pernas até a vertical; o voador apoia os pés nas pernas dela e fica sentado, coluna alta.", "Desçam pelo mesmo caminho."], "r": "Lenta, os dois.", "c": "Guardião ao lado do voador o tempo todo. Aprendam com um instrutor, se puderem.", "v": "Soltem as mãos por um instante."},
+{"n": "encontro", "t": "Estrela", "o": "", "l": 3, "com": "adulto", "so": true, "te": "equil forca", "fo": "ombros centro", "d": "3 tentativas de 10 s", "p": ["A base deita com as pernas na vertical; o voador fica junto à cabeça dela, de frente para os pés.", "A base apoia os pés nos ombros do voador, e os dois se dão as mãos com os braços firmes.", "O voador sobe o quadril e depois as pernas, até ficar de cabeça para baixo, pernas abertas em estrela.", "Para descer, fecha as pernas e baixa um pé de cada vez, com o guardião acompanhando."], "r": "Curta e regular; ninguém prende o ar.", "c": "É a carta mais arriscada do baralho: aprendam com um instrutor e sempre com o guardião, que mantém as duas mãos no quadril do voador da entrada à saída. Antes, a base já sabe o Trono e o voador treinou a parada de mão com as pernas abertas, com o guardião. Não façam com pressão alta, glaucoma, problema de retina, de pescoço ou gravidez.", "v": "Comecem só levando o quadril acima dos ombros, sem abrir as pernas."}
 );
 const cont = {};
 C.forEach((c,i)=>{Object.assign(c,EXTRA[c.t]||{});c.id=i;c.k=c.n+":"+c.t;cont[c.n]=(cont[c.n]||0)+1;c.num=cont[c.n];
@@ -2390,7 +2472,7 @@ function abrir(c){
   const E=eixos();
   $("#m-kick").innerHTML=`${svg(c.n)} ${S[c.n].nome} ${c.num}`;
   $("#m-title").textContent=c.t;
-  $("#m-fig").innerHTML=figura(c); $("#m-fig").hidden=!FIG[c.t];
+  $("#m-fig").innerHTML=figura(c); $("#m-fig").hidden=!FIG[c.t]&&!ACRO[c.t]; $("#m-fig").classList.toggle("acro",!!ACRO[c.t]);
   $("#m-info").innerHTML=`<span>${c.d}</span>·<span>${c.lc?`${dots(c.lc)} com criança, ${dots(c.l)} com adulto`:`${dots(c.l)} ${NIVEL[c.l]}`}</span>${c.os.length?`·<span>${origTags(c)} ${c.os.map(o=>ESC[o].nome).join(" · ")}</span>`:""}`;
   $("#m-axes").innerHTML = c.te.map(t=>`<span class="pill${t===E.tema?" hit":""}">Tema: ${TEMAS[t]}</span>`).join("")
     + c.fo.map(f=>`<span class="pill${f===E.foco?" hit":""}">Foco: ${FOCOS[f]}</span>`).join("")
@@ -2505,7 +2587,7 @@ function pintarAula(){
   $("#aula").style.setProperty("--c",`var(${S[c.n].cor})`);
   $("#a-prog").innerHTML=`<b>${ai+1}</b> de ${n} · ${S[c.n].nome}`;
   $("#a-card").innerHTML=`<div class="kicker">${svg(c.n)} ${S[c.n].nome} ${c.num}${done.has(c.k)?" · feita hoje ✓":""}</div>
-    ${FIG[c.t]?`<div class="a-fig">${figura(c)}</div>`:""}<h2>${c.t}</h2><div class="a-dose">${c.d}${c.eq?` · ⚙ ${eqTexto(c)}`:""}</div>${corpoCarta(c)}${regHTML(c,"a-reg")}`;
+    ${FIG[c.t]||ACRO[c.t]?`<div class="a-fig">${figura(c)}</div>`:""}<h2>${c.t}</h2><div class="a-dose">${c.d}${c.eq?` · ⚙ ${eqTexto(c)}`:""}</div>${corpoCarta(c)}${regHTML(c,"a-reg")}`;
   const dt=doseTempo(c);
   $("#a-dose-btn").hidden=!dt;
   if(dt){$("#a-dose-btn").textContent=`⏱ ${dt.rot}`;$("#a-dose-btn").dataset.t=dt.seg;}
@@ -2865,7 +2947,7 @@ function entrarPasso(){
     $("#r-bloco").textContent=`${R.bi+1} de ${R.blocos.length} · ${B.b.nome}`;
     $("#r-desc").textContent=B.b.desc;
     const c=B.b.mov&&C.find(x=>x.t===B.b.mov);
-    $("#r-fig").innerHTML=c&&FIG[c.t]?figura(c):"";
+    $("#r-fig").innerHTML=c&&(FIG[c.t]||ACRO[c.t])?figura(c):"";
   }
   $("#r-cab").textContent=p.cab||"";
   $("#r-rot").textContent=p.rot||"Respire livremente";
@@ -2982,6 +3064,9 @@ const ESCADAS = {
   saltar:{nome:"Saltar e aterrissar",desc:"Primeiro pousar bem, depois saltar longe, alto e certeiro.",
     d:["caminho:Aterrissagem macia", "caminho:Saltitos", "caminho:Salto em distância", "caminho:Saltar para o degrau", "caminho:Descer do degrau", "caminho:Saltos de patinador", "caminho:Salto de precisão"],
     nota:"“Limpa” quer dizer pousar sem barulho e sem dor."},
+  acro:{nome:"Acroyoga",dois:true,desc:"Entre dois adultos, com um terceiro olhando: base, voador e guardião, do chão ao voo.",
+    d:["encontro:Base, voador e guardião", "encontro:Pés nos quadris", "encontro:Descidas e saídas", "encontro:Aviãozinho", "encontro:Pássaro", "encontro:Trono", "encontro:Estrela"],
+    nota:"Um guardião sempre, pelo menos nas primeiras semanas em cada degrau. Comece perto do chão e só suba com a base firme. Para fechar, use a carta Alongamento assistido."}
 };
 const TEMPORADAS = {
   hebert:{nome:"Semana do Método Natural",curto:"Método Natural",dias:7,semana:true,dur:"media",
